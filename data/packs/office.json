@@ -1,0 +1,22 @@
+[
+  {"type":"YES_NO","text":"Would you rather start early or finish late?"},
+  {"type":"YES_NO","text":"Could you take a meeting while walking outside?"},
+  {"type":"YES_NO","text":"Do you keep a to-do list?"},
+  {"type":"YES_NO","text":"Would you volunteer to present first?"},
+  {"type":"YES_NO","text":"Have you ever sent a message to the wrong work chat?"},
+  {"type":"YES_NO","text":"Do you prefer a camera-on meeting?"},
+  {"type":"YES_NO","text":"Would you take a four-day workweek?"},
+  {"type":"YES_NO","text":"Do you read work messages after hours?"},
+  {"type":"A_B","text":"Pick a meeting style.","options":["Quick call","Written update"]},
+  {"type":"A_B","text":"Choose a desk upgrade.","options":["Better chair","Bigger screen"]},
+  {"type":"A_B","text":"Best focus soundtrack?","options":["Instrumental","Total silence"]},
+  {"type":"A_B","text":"Pick a team treat.","options":["Coffee run","Afternoon walk"]},
+  {"type":"SLIDER","text":"How organized is this team?","unit":"/ 100"},
+  {"type":"SLIDER","text":"How much does this team enjoy brainstorming?","unit":"/ 100"},
+  {"type":"SLIDER","text":"How likely is this team to reply quickly?","unit":"/ 100"},
+  {"type":"SLIDER","text":"How good is this team at celebrating small wins?","unit":"/ 100"},
+  {"type":"YES_NO","text":"Would you join this team for a quiz night?"},
+  {"type":"A_B","text":"Pick a project kickoff.","options":["Whiteboard","Walk and talk"]},
+  {"type":"SLIDER","text":"How often does this team take a proper break?","unit":"/ 100"},
+  {"type":"A_B","text":"Choose your ideal Friday finish.","options":["Early finish","Team game"]}
+]

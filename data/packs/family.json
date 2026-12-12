@@ -1,0 +1,22 @@
+[
+  {"type":"YES_NO","text":"Would you rather host a family dinner or bring dessert?"},
+  {"type":"YES_NO","text":"Do you usually remember birthdays without a reminder?"},
+  {"type":"YES_NO","text":"Would you try a new recipe for a gathering?"},
+  {"type":"YES_NO","text":"Have you ever laughed so hard you cried?"},
+  {"type":"YES_NO","text":"Would you enjoy a family game night every month?"},
+  {"type":"YES_NO","text":"Do you take photos at most gatherings?"},
+  {"type":"YES_NO","text":"Would you choose a board game over a movie?"},
+  {"type":"YES_NO","text":"Could you go camping for a weekend?"},
+  {"type":"A_B","text":"Pick a family outing.","options":["Picnic","Museum"]},
+  {"type":"A_B","text":"Choose a comfort food.","options":["Soup","Fresh bread"]},
+  {"type":"A_B","text":"Pick a holiday activity.","options":["Decorate","Cook together"]},
+  {"type":"A_B","text":"Choose a perfect Sunday.","options":["Outdoors","At home"]},
+  {"type":"SLIDER","text":"How good is this group at telling stories?","unit":"/ 100"},
+  {"type":"SLIDER","text":"How competitive is this group at games?","unit":"/ 100"},
+  {"type":"SLIDER","text":"How likely is this group to bring extra snacks?","unit":"/ 100"},
+  {"type":"SLIDER","text":"How well does this group keep a surprise?","unit":"/ 100"},
+  {"type":"YES_NO","text":"Would you let this group choose the next movie?"},
+  {"type":"A_B","text":"Pick a celebration style.","options":["Big gathering","Small dinner"]},
+  {"type":"SLIDER","text":"How much does this group enjoy taking a group photo?","unit":"/ 100"},
+  {"type":"A_B","text":"Choose a road trip playlist.","options":["Throwbacks","Singalongs"]}
+]

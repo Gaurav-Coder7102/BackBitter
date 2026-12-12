@@ -1,0 +1,22 @@
+[
+  {"type":"YES_NO","text":"Would you rather have a surprise day off or a surprise trip?"},
+  {"type":"YES_NO","text":"Could you go a week without social media?"},
+  {"type":"YES_NO","text":"Have you ever laughed at the wrong moment?"},
+  {"type":"YES_NO","text":"Would you try a food without knowing what it is?"},
+  {"type":"YES_NO","text":"Do you usually arrive early?"},
+  {"type":"YES_NO","text":"Could you keep a straight face during a prank?"},
+  {"type":"YES_NO","text":"Would you sing karaoke in front of this group?"},
+  {"type":"YES_NO","text":"Have you ever rewatched a show just for comfort?"},
+  {"type":"A_B","text":"Pick the better weekend plan.","options":["Big adventure","Slow morning"]},
+  {"type":"A_B","text":"Choose your ideal road trip seat.","options":["Driver","DJ"]},
+  {"type":"A_B","text":"What wins on a rainy day?","options":["A good book","A good movie"]},
+  {"type":"A_B","text":"Pick a tiny luxury.","options":["Fresh sheets","Hot coffee"]},
+  {"type":"SLIDER","text":"How spontaneous is this group?","unit":"/ 100"},
+  {"type":"SLIDER","text":"How competitive is this group?","unit":"/ 100"},
+  {"type":"SLIDER","text":"How likely is this group to miss a turn?","unit":"/ 100"},
+  {"type":"SLIDER","text":"How good is this group at keeping secrets?","unit":"/ 100"},
+  {"type":"YES_NO","text":"Would you trust this group to plan your holiday?"},
+  {"type":"A_B","text":"Choose a superpower for one day.","options":["Fly","Be invisible"]},
+  {"type":"SLIDER","text":"How much does this group love a group photo?","unit":"/ 100"},
+  {"type":"A_B","text":"Pick a late-night snack.","options":["Sweet","Salty"]}
+]

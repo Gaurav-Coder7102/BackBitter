@@ -1,0 +1,22 @@
+[
+  {"type":"YES_NO","text":"Would you join a club just to meet new people?"},
+  {"type":"YES_NO","text":"Have you ever studied the night before an exam?"},
+  {"type":"YES_NO","text":"Would you take a class because the title sounds fun?"},
+  {"type":"YES_NO","text":"Do you prefer studying with other people?"},
+  {"type":"YES_NO","text":"Could you find your way around campus without a map?"},
+  {"type":"YES_NO","text":"Would you try an open mic?"},
+  {"type":"YES_NO","text":"Have you ever forgotten why you walked into a room?"},
+  {"type":"YES_NO","text":"Would you join a spontaneous day trip?"},
+  {"type":"A_B","text":"Pick a study spot.","options":["Library","Coffee shop"]},
+  {"type":"A_B","text":"Choose a campus event.","options":["Live music","Food fair"]},
+  {"type":"A_B","text":"Pick a group project role.","options":["Idea person","Organizer"]},
+  {"type":"A_B","text":"Choose a free afternoon.","options":["Explore town","Catch up on sleep"]},
+  {"type":"SLIDER","text":"How spontaneous is this group?","unit":"/ 100"},
+  {"type":"SLIDER","text":"How likely is this group to pull an all-nighter?","unit":"/ 100"},
+  {"type":"SLIDER","text":"How good is this group at finding food?","unit":"/ 100"},
+  {"type":"SLIDER","text":"How competitive is this group?","unit":"/ 100"},
+  {"type":"YES_NO","text":"Would you trust this group to plan a day out?"},
+  {"type":"A_B","text":"Pick a study break.","options":["Walk outside","Snack run"]},
+  {"type":"SLIDER","text":"How much does this group like a challenge?","unit":"/ 100"},
+  {"type":"A_B","text":"Choose a group chat name style.","options":["Very literal","Very mysterious"]}
+]
